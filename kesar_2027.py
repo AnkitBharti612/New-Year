@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Kesar 2027 — Pure Black Countdown to Midnight Celebration (Pure Python)
+— Pure Black Countdown to Midnight Celebration (Pure Python)
 
 Before 12:00 (January 1, 2027 00:00:00):
     Pure black screen with ONLY the live countdown timer.
@@ -11,7 +11,7 @@ At exactly 12:00:00:
     Happy New Year, 2027 message.
 
 Run with:
-    python kesar_2027.py
+    python.py
 """
 
 from __future__ import annotations
