@@ -1,0 +1,6 @@
+{
+  "name": "Kesar 2027",
+  "description": "A vibrant animated New Year 2027 celebration featuring interactive saffron-gold fireworks, live midnight countdown, floating sky lanterns, and a wishes wall.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
